@@ -102,13 +102,13 @@ The script will ask you:
 
 1. **Mode**
 
-   - ` [ppl-ai-file-upload.s3.amazonaws](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/104295607/e052cef8-0cfb-4cde-9605-35fa94114e33/remove_background_pro.py)` Single image  
-   - ` [ppl-ai-file-upload.s3.amazonaws](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/images/104295607/f87213a5-03a6-4370-8aca-73b27ef62fcf/image.jpg)` Batch folder
+   - `` Single image  
+   - `` Batch folder
 
 2. **Device**
 
-   - ` [ppl-ai-file-upload.s3.amazonaws](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/104295607/e052cef8-0cfb-4cde-9605-35fa94114e33/remove_background_pro.py)` GPU (if available via `onnxruntime-gpu`)  
-   - ` [ppl-ai-file-upload.s3.amazonaws](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/images/104295607/f87213a5-03a6-4370-8aca-73b27ef62fcf/image.jpg)` CPU  
+   - `` GPU (if available via `onnxruntime-gpu`)  
+   - `` CPU  
 
    > This choice is for UI only. The actual backend is controlled by `onnxruntime` / `onnxruntime-gpu`.
 
