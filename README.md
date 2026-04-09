@@ -1,4 +1,3 @@
-
 ```markdown
 # Background Remover (High-Quality, Local, Python)
 
